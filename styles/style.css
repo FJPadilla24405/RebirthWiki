@@ -319,6 +319,92 @@ footer{
 	text-align: center;
 }
 
+/********** SWITCH STUFF **********/
+#switchbox1{
+    display: inline-flex;
+    vertical-align: middle;
+}
+
+#activeswitch{
+    width: 8em;
+    height: 3em;
+    background: linear-gradient(180deg, #8130a1, #1f112f);
+	border: 2px solid #3055A1;
+	font-family: "Rubik";
+    font-weight: 1000;
+    font-size: 90%;
+    text-align: center;
+    line-height: 1;
+    border-radius: 10px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    padding: 0.08em 0.15em;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    word-wrap: break-word;
+    cursor: default;
+    box-shadow: 1px 1px 1px 0.1px;
+    border-color: #35003a;
+    color: #250024;
+}
+
+#activeswitch a{
+	color:#ffee00;
+	font-size: 125%;
+	text-decoration: none;
+}
+
+#activeswitch:hover{
+    border-color: #585757;
+    color: #585757;
+	cursor:pointer
+}
+
+#activeswitch:hover a{
+	color:#fff78d;
+}
+
+#inactiveswitch{
+    width: 8em;
+    height: 3em;	
+	border: 2px solid #3055A1;
+	font-family: "Rubik";
+    font-weight: 1000;
+    font-size: 90%;
+    text-align: center;
+    line-height: 1;
+    border-radius: 10px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    padding: 0.08em 0.15em;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    word-wrap: break-word;
+    cursor: default;
+    box-shadow: 1px 1px 1px 0.1px;
+    border-color: #35003a;
+    color: #250024;
+}
+
+#inactiveswitch a{
+    color:#6f00ff;
+	font-size: 125%;
+	text-decoration: none;
+}
+
+#inactiveswitch:hover{
+    border-color: #585757;
+    color: #585757;
+	background: linear-gradient(180deg, #a3a3a3, #2c2c2c);
+	cursor:pointer
+}
+
+#inactiveswitch:hover a{
+    color:#dfdfdf;
+}
+
 /********** MEDIUM/SMALL SCREENS **********/
 
 @media (max-width:1000px) {
