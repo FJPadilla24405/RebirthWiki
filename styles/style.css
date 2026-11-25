@@ -76,6 +76,11 @@ a.redlink{text-decoration: none; color: var(--redlink);}
 
 sidebar{
 	grid-area: sidebar;
+	position:fixed;
+	width: 200px;
+	z-index: 1; /* Stay on top */
+  	top: 1; /* Stay at the top */
+  	left: 0;
 }
 
 sidebar .logo-image{
@@ -161,6 +166,15 @@ main{
 
 #character-list img{
 	clip-path: circle();
+}
+
+#small {
+	position: relative;
+	top: 8px;
+	margin-top: -100px;
+	clip-path: circle();
+	width: 30px;
+	
 }
 
 /***** box navs *****/
@@ -422,6 +436,7 @@ footer{
 	main{
 		flex-grow: 1;
 		margin: 0 10px;
+		margin-top: 75px;
 		
 		border-radius: 10px;
 		border-right: 2px solid var(--mainborder);
@@ -429,6 +444,11 @@ footer{
 	
 	/*hide logo image*/
 	.logo-image{display: none;}
+
+	sidebar{
+		width:98.5vw;
+		
+	}
 	
 	/*make the sidebar navs horizontal*/
 	sidebar nav{
@@ -467,9 +487,22 @@ footer{
 	}
 }
 
+@media (max-width:644px) {
+	main{
+		margin-top: 100px;
+	}
+	sidebar {
+		width:97.6vw;
+	}
+}
+
 /********** SMALL SCREENS **********/
 
 @media (max-width:576px) {
+
+	main {
+		margin-top: 125px;
+	}
 	
 	/*make the sidebar nav headers appear above the links, for space*/
 	sidebar nav{
@@ -502,5 +535,13 @@ footer{
 		float: none;
 		display: block;
 		margin: 0 auto 5px auto;
+	}
+}
+
+@media (max-width:547px) {
+	main{
+
+		margin-top: 150px;
+
 	}
 }
