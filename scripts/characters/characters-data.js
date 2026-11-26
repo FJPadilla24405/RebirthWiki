@@ -229,4 +229,24 @@ const characters = [
         species: ["human"],
         tags: ["ssenmodnar", "roblox"]
     },
+    {
+        name: "Flame",
+        image: "../images/characters/vovka/flame/Icon.png",
+        link: "#",
+        creator: "vovka",
+        status: "alive",
+        appearance: "rp",
+        species: ["monster"],
+        tags: ["rebirth", "ssenmodnar", "roblox"]
+    },
+    {
+        name: "Electro",
+        image: "../images/characters/jay/rp/electro/Icon.png",
+        link: "#",
+        creator: "jay",
+        status: "alive",
+        appearance: "rp",
+        species: ["monster"],
+        tags: ["rebirth", "ssenmodnar", "roblox"]
+    },
 ];
