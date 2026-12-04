@@ -2,23 +2,22 @@
 :root{
 	/*text*/
 	--text: #000;
-	--link: #0000EE;
-	--linkhover: #000066;
+	--link: #8001ca;
+	--linkhover: #410066;
 	--redlink: #CC0000;
 	--header: #000;
 	--boxheader: #000;
 	
 	/*borders and underlines*/
-	--mainborder: #666;
-	--boxborder: #666;
-	--headerunderline: #666;
+	--mainborder: #29b61d;
+	--boxborder: #3f0063;
+	--headerunderline: #33005e;
 	
 	/*backgrounds*/
-	--bodybg: #ddd;
-	--mainbg: #fff;
-	--boxbg: #eee; 
-	--boxheaderbg: #fff;
-	--sidebarlinkhoverbg: #ddd;
+	--bodybg: #28003a;
+	--mainbg: #f8e0ff;
+	--boxbg: #dfcfe9; 
+	--boxheaderbg: #f8e0ff;
 }
 
 /********** BASIC STYLING **********/
@@ -31,8 +30,15 @@ body{
 	padding: 0;
 }
 
-a{color: var(--link); text-decoration: underline;}
-a:hover{color: var(--linkhover);}
+a{
+	color: var(--link);
+	text-decoration: none;
+}
+
+a:hover{
+	color: var(--linkhover);
+	text-decoration: underline;
+}
 
 h1, h2, h3, h4, h5{
 	margin-top: 0;   
@@ -118,10 +124,6 @@ sidebar nav a{
 	padding: 2px;
 }
 
-sidebar nav a:hover{
-	background-color: var(--sidebarlinkhoverbg);
-}
-
 /********** MAIN **********/
 
 main{
@@ -183,6 +185,10 @@ main{
 
 #characterlink {
 	text-decoration: none;
+}
+
+#characterlink:hover {
+	text-decoration: underline;
 }
 
 /***** box navs *****/
@@ -339,6 +345,7 @@ figure.gallery-image figcaption{
 footer{
 	grid-area: footer;
 	text-align: center;
+	color: white;
 }
 
 /********** SWITCH STUFF **********/

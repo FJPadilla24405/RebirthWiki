@@ -23,6 +23,7 @@ function createCharacter(character) {
 
     const a = document.createElement("a");
     a.href = character.link;
+    a.style.fontWeight = 700;
 
     const img = document.createElement("img");
     img.src = character.image;
@@ -32,6 +33,9 @@ function createCharacter(character) {
 
     a.appendChild(img);
     a.appendChild(document.createTextNode(character.name));
+    getAverageColor(character.image).then(color => {
+    a.style.color = color;
+    }); 
 
     li.appendChild(a);
 
@@ -62,4 +66,46 @@ function generateCharacters(visibleCharacters) {
 
     });
 
+}
+
+async function getAverageColor(imageSrc) {
+
+    const img = new Image();
+    img.crossOrigin = "Anonymous";
+    img.src = imageSrc;
+
+    await img.decode();
+
+    const canvas = document.createElement("canvas");
+    const ctx = canvas.getContext("2d");
+
+    canvas.width = img.width;
+    canvas.height = img.height;
+
+    ctx.drawImage(img, 0, 0);
+
+    // Obtener los píxeles de la imagen
+    const pixels = ctx.getImageData(
+        0, 0, canvas.width, canvas.height
+    ).data;
+
+    let r = 0, g = 0, b = 0;
+    const totalPixels = pixels.length / 4;
+
+    // Sumar los valores RGB de todos los píxeles
+    for (let i = 0; i < pixels.length; i += 4) {
+        r += pixels[i];
+        g += pixels[i + 1];
+        b += pixels[i + 2];
+    }
+
+    // Calcular la media de cada componente
+    r = Math.round(r / totalPixels);
+    g = Math.round(g / totalPixels);
+    b = Math.round(b / totalPixels);
+
+    // Convertir RGB a hexadecimal
+    return "#" + [r, g, b]
+        .map(c => c.toString(16).padStart(2, "0"))
+        .join("");
 }
