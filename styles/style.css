@@ -2,6 +2,7 @@
 :root{
 	/*text*/
 	--text: #000;
+	--sidetext: #8001ca;
 	--link: #8001ca;
 	--linkhover: #410066;
 	--redlink: #CC0000;
@@ -18,6 +19,7 @@
 	--mainbg: #f8e0ff;
 	--boxbg: #dfcfe9; 
 	--boxheaderbg: #f8e0ff;
+	--sidehover: #f8e0ff;
 }
 
 /********** BASIC STYLING **********/
@@ -122,6 +124,13 @@ sidebar nav ul{
 sidebar nav a{
 	display: block;
 	padding: 2px;
+	color: var(--sidetext)
+}
+
+sidebar nav a:hover{
+	background-color: var(--sidehover);
+	border-top-right-radius: 20px;
+	border-bottom-right-radius: 20px;
 }
 
 /********** MAIN **********/
@@ -218,7 +227,7 @@ table.infobox{
 	padding: 2px;
 	border: 2px solid var(--boxborder);
 	width: 300px;
-	
+	border-radius: 20px;
 	float: right;
 	margin-left: 10px;
 	
@@ -238,6 +247,7 @@ table.infobox th[colspan="2"]{
 	background-color: var(--boxheaderbg);
 	color: var(--boxheader);
 	margin: 0;
+	border-radius: 20px;
 }
 
 table.infobox th, table.infobox td{
@@ -251,6 +261,7 @@ details.toc{
 	padding: 5px 10px;
 	margin-bottom: 10px;
 	display: inline-block;
+	border-radius: 5%;
 	
 	border: 2px solid var(--boxborder);
 }

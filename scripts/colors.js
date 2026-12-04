@@ -20,7 +20,7 @@ async function generatePalette(imageSrc, paletteSize = 10000) {
         willReadFrequently: true
     });
 
-    const size = 100;
+    const size = 250;
     canvas.width = size;
     canvas.height = size;
 
@@ -108,29 +108,29 @@ async function generatePalette(imageSrc, paletteSize = 10000) {
 
         vibrant: color =>
             color.s >= 0.50 &&
-            color.l >= 0.33 &&
-            color.l <= 0.66,
+            color.l >= 0.30 &&
+            color.l <= 0.60,
 
         lightVibrant: color =>
             color.s >= 0.50 &&
-            color.l > 0.66,
+            color.l > 0.60,
 
         darkVibrant: color =>
             color.s >= 0.50 &&
-            color.l < 0.33,
+            color.l < 0.30,
 
         muted: color =>
             color.s < 0.50 &&
-            color.l >= 0.33 &&
-            color.l <= 0.66,
+            color.l >= 0.30 &&
+            color.l <= 0.60,
 
         lightMuted: color =>
             color.s < 0.50 &&
-            color.l > 0.66,
+            color.l > 0.60,
 
         darkMuted: color =>
             color.s < 0.50 &&
-            color.l < 0.33
+            color.l < 0.30
     };
 
     // Colores que ya han sido asignados.
@@ -275,20 +275,22 @@ async function applyCharacterPalette(imageSrc) {
     const root = document.documentElement;
 
     const variables = {
-        "--text": palette.darkVibrant,
-        "--link": palette.vibrant,
-        "--linkhover": palette.dominant,
+        "--text": palette.darkMuted,
+        "--sidetext": palette.darkVibrant,
+        "--link": palette.lightVibrant,
+        "--linkhover": palette.vibrant,
         "--header": palette.darkVibrant,
         "--boxheader": palette.darkVibrant,
 
-        "--mainborder": palette.dominant,
+        "--mainborder": palette.darkVibrant,
         "--boxborder": palette.darkVibrant,
         "--headerunderline": palette.darkVibrant,
 
-        "--bodybg": palette.darkVibrant,
+        "--bodybg": palette.darkMuted,
         "--mainbg": palette.lightMuted,
         "--boxbg": palette.muted,
         "--boxheaderbg": palette.lightMuted,
+        "--sidehover": palette.muted,
     };
 
     for (const [property, value] of Object.entries(variables)) {
