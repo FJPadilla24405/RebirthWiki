@@ -113,11 +113,13 @@ async function generatePalette(imageSrc, paletteSize = 10000) {
 
         lightVibrant: color =>
             color.s >= 0.50 &&
-            color.l > 0.60,
+            color.l > 0.60 &&
+            color.l < 0.90,
 
         darkVibrant: color =>
             color.s >= 0.50 &&
-            color.l < 0.30,
+            color.l < 0.30 &&
+            color.l > 0.05,
 
         muted: color =>
             color.s < 0.50 &&
@@ -126,11 +128,13 @@ async function generatePalette(imageSrc, paletteSize = 10000) {
 
         lightMuted: color =>
             color.s < 0.50 &&
-            color.l > 0.60,
+            color.l > 0.60 &&
+            color.l < 0.90,
 
         darkMuted: color =>
             color.s < 0.50 &&
-            color.l < 0.30
+            color.l < 0.30 &&
+            color.l > 0.05,
     };
 
     // Colores que ya han sido asignados.
@@ -279,6 +283,7 @@ async function applyCharacterPalette(imageSrc) {
         "--sidetext": palette.darkVibrant,
         "--link": palette.lightVibrant,
         "--linkhover": palette.vibrant,
+        "--texthover": palette.lightVibrant,
         "--header": palette.darkVibrant,
         "--boxheader": palette.darkVibrant,
 

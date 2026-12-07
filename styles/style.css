@@ -5,6 +5,7 @@
 	--sidetext: #8001ca;
 	--link: #8001ca;
 	--linkhover: #410066;
+	--texthover: #410066;
 	--redlink: #CC0000;
 	--header: #000;
 	--boxheader: #000;
@@ -129,6 +130,7 @@ sidebar nav a{
 
 sidebar nav a:hover{
 	background-color: var(--sidehover);
+	color: var(--texthover);
 	border-top-right-radius: 20px;
 	border-bottom-right-radius: 20px;
 }
