@@ -201,7 +201,7 @@ const characters = [
     },
     {
         name: "Erebus",
-        image: "../images/characters/vovka/erebus/Icon2.png",
+        image: "../images/characters/vovka/erebus/Icon.png",
         link: "#",
         creator: "vovka",
         status: "alive",
@@ -227,7 +227,7 @@ const characters = [
         status: "dead",
         appearance: "rp",
         species: ["human"],
-        tags: ["ssenmodnar", "roblox"]
+        tags: ["rebirth", "ssenmodnar", "roblox"]
     },
     {
         name: "Flame",
@@ -248,5 +248,15 @@ const characters = [
         appearance: "rp",
         species: ["monster"],
         tags: ["rebirth", "ssenmodnar", "roblox"]
+    },
+    {
+        name: "Rasuil",
+        image: "../images/characters/jay/rp/rasuil/Icon.png",
+        link: "#",
+        creator: "jay",
+        status: "alive",
+        appearance: "rp",
+        species: ["angel"],
+        tags: ["rebirth"]
     },
 ];

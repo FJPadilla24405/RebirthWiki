@@ -20,7 +20,7 @@
 	--mainbg: #f8e0ff;
 	--boxbg: #dfcfe9; 
 	--boxheaderbg: #f8e0ff;
-	--sidehover: #f8e0ff;
+	--sidehover: #dfcfe9;
 }
 
 /********** BASIC STYLING **********/
@@ -59,6 +59,10 @@ h1, h2{
 }
 
 img{max-width: 100%}
+
+audio{
+	width: 100%;
+}
 
 /********** UTILITY CLASSES **********/
 
@@ -263,7 +267,7 @@ details.toc{
 	padding: 5px 10px;
 	margin-bottom: 10px;
 	display: inline-block;
-	border-radius: 5%;
+	border-radius: 20px;
 	
 	border: 2px solid var(--boxborder);
 }
@@ -286,6 +290,8 @@ figure.left-image, figure.right-image{
 	max-width: 253px;
 	
 	border: 2px solid var(--boxborder);
+	border-radius: 10px;
+	background-color: var(--link);
 }
 
 figure.left-image img, figure.right-image img{
@@ -319,7 +325,9 @@ figure.right-image{
 
 figure.gallery-image{
 	padding: 5px;
+	background-color: var(--link);
 	border: 2px solid var(--boxborder);
+	border-radius: 10px;
 	margin: 0;
 }
 
@@ -345,6 +353,7 @@ figure.gallery-image figcaption{
 	align-items: center;
 	
 	border: 2px solid var(--boxborder);
+	border-radius: 20px;
 }
 
 .notice p{

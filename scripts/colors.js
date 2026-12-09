@@ -134,7 +134,7 @@ async function generatePalette(imageSrc, paletteSize = 10000) {
         darkMuted: color =>
             color.s < 0.50 &&
             color.l < 0.30 &&
-            color.l > 0.05,
+            color.l > 0.08,
     };
 
     // Colores que ya han sido asignados.
