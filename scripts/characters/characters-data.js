@@ -42,7 +42,7 @@ const characters = [
     {
         name: "Aiden",
         image: "../images/characters/pot/rp/aiden/Icon.png",
-        link: "#",
+        link: "characters/pot/rp/aiden.html",
         creator: "pot",
         status: "alive",
         appearance: "rp",
@@ -212,7 +212,7 @@ const characters = [
     {
         name: "Creene",
         image: "../images/characters/joan/creene/Icon.png",
-        link: "#",
+        link: "characters/joan/rp/creene.html",
         creator: "joan",
         status: "alive",
         appearance: "rp",
@@ -258,5 +258,55 @@ const characters = [
         appearance: "rp",
         species: ["angel"],
         tags: ["rebirth"]
+    },
+    {
+        name: "Set",
+        image: "../images/characters/jay/rp/set/Icon.png",
+        link: "#",
+        creator: "jay",
+        status: "dead",
+        appearance: "rp",
+        species: ["demon"],
+        tags: ["rebirth"]
+    },
+    {
+        name: "Hestia",
+        image: "../images/characters/joan/hestia/Icon.png",
+        link: "#",
+        creator: "joan",
+        status: "alive",
+        appearance: "rp",
+        species: ["demon"],
+        tags: ["rebirth"]
+    },
+    {
+        name: "Lillian",
+        image: "../images/characters/joan/lily/Icon.png",
+        link: "#",
+        creator: "joan",
+        status: "alive",
+        appearance: "rp",
+        species: ["angel"],
+        tags: ["rebirth", "ssenmodnar"]
+    },
+    {
+        name: "Nubia",
+        image: "../images/characters/joan/nubia/Icon.png",
+        link: "#",
+        creator: "joan",
+        status: "alive",
+        appearance: "rp",
+        species: ["monster"],
+        tags: ["rebirth", "ssenmodnar"]
+    },
+    {
+        name: "Light",
+        image: "../images/characters/vovka/light/Icon.png",
+        link: "#",
+        creator: "vovka",
+        status: "alive",
+        appearance: "rp",
+        species: ["monster"],
+        tags: ["rebirth", "ssenmodnar"]
     },
 ];

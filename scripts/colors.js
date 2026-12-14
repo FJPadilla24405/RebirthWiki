@@ -129,7 +129,7 @@ async function generatePalette(imageSrc, paletteSize = 10000) {
         lightMuted: color =>
             color.s < 0.50 &&
             color.l > 0.60 &&
-            color.l < 0.90,
+            color.l < 0.80,
 
         darkMuted: color =>
             color.s < 0.50 &&
@@ -200,31 +200,37 @@ function categoryDistance(type, color) {
     switch (type) {
 
         case "vibrant":
-            return Math.abs(color.s - 0.70) +
-                   Math.abs(color.l - 0.50);
+            // Saturación alta y luminosidad entre 0.30 y 0.60.
+            return Math.abs(color.s - 0.75) +
+                   Math.abs(color.l - 0.45);
 
         case "lightVibrant":
-            return Math.abs(color.s - 0.70) +
-                   Math.abs(color.l - 0.80);
+            // Saturación alta y luminosidad entre 0.60 y 0.90.
+            return Math.abs(color.s - 0.75) +
+                   Math.abs(color.l - 0.75);
 
         case "darkVibrant":
-            return Math.abs(color.s - 0.70) +
-                   Math.abs(color.l - 0.25);
+            // Saturación alta y luminosidad entre 0.05 y 0.30.
+            return Math.abs(color.s - 0.75) +
+                   Math.abs(color.l - 0.175);
 
         case "muted":
+            // Saturación baja y luminosidad entre 0.30 y 0.60.
             return Math.abs(color.s - 0.25) +
-                   Math.abs(color.l - 0.50);
+                   Math.abs(color.l - 0.45);
 
         case "lightMuted":
+            // Saturación baja y luminosidad entre 0.60 y 0.80.
             return Math.abs(color.s - 0.25) +
-                   Math.abs(color.l - 0.80);
+                   Math.abs(color.l - 0.70);
 
         case "darkMuted":
+            // Saturación baja y luminosidad entre 0.08 y 0.30.
             return Math.abs(color.s - 0.25) +
-                   Math.abs(color.l - 0.25);
+                   Math.abs(color.l - 0.19);
 
         default:
-            return 0;
+            return Infinity;
     }
 }
 
